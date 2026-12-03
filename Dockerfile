@@ -2,9 +2,9 @@
 
 # Version + checksums are bumped by scripts/update-cursor-agent.sh
 # (run daily by .github/workflows/update-cursor-agent.yml).
-ARG CURSOR_AGENT_VERSION=2026.11.22-e9042b2
-ARG CURSOR_AGENT_SHA256_X64=7663b1c5d1b56e095ef8e23bef38d66df6cfd665c4873470214e0e411f0f97b3
-ARG CURSOR_AGENT_SHA256_ARM64=7b7dd0020fb9a2a9e1e7e3f39e2f9f512d1dd9577174ecda8aa82ac31dbc9565
+ARG CURSOR_AGENT_VERSION=2026.12.02-8b70b6c
+ARG CURSOR_AGENT_SHA256_X64=bdc477a892e6547e905cf4b3bbaca5fcd2c5883f60bff15af97eeb7a740d3553
+ARG CURSOR_AGENT_SHA256_ARM64=716f0f243dc10201a239497494eafbefeabed5b7ec6d78e72235c2bb20a4d933
 
 # ---------------------------------------------------------------------------
 # Base: Debian 13 (trixie) slim, pinned by tag and digest (Dependabot bumps both).
